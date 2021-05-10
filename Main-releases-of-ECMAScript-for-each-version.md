@@ -21,3 +21,7 @@
 ### * Array methods
   * most array method functions take 3 parameters (value, index, array_itself)
   * reduce and reduceRight takes 4 parameters (iniital value, value, index, array_itself)
+
+### * Json methods
+  * JSON.parse() parse json ojbect string from server to a javascript object.
+  * 
