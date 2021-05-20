@@ -1,1 +1,1 @@
-[Chapter 1](Spring-Boot-in-Action-1)
+[Chapter 1 - Bootstarting](Spring-Boot-in-Action-1)
