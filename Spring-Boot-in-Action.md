@@ -6,7 +6,7 @@ Minimum things need to do to create a spring web application:
 4. controller response to http request
 5. web server, like tomcat to deploy the application
 
-Spring essentials:
+Spring Boot essentials:
 1. Automatic configuration
 2. Starter dependencies
 3. Command-line interfaces
