@@ -15,11 +15,17 @@
 3. As it directly pertains to the example in this chapter, the following configuration desisions are made by the conditions in auto-configuration:
 
    3.1 H2 is in classpath, so an embeded database bean (java.sql.Datasource) will be created. Hibernate(the implementation of JPA) uses this bean to access database.
+
    3.2 Hibernate Entity Manager (transitively via Spring Data JPA) is in classpath, so auto-configuration will configure beans, like LocalContainerEntityManagerFactoryBean and JpaVendorAdapter, to support Hibernate.
+
    3.3 Spring Data JPA is in classpath, repository implementations from repository interface will be automatically created.
+
    3.4 Thymeleaf is in classpath, so a Thymeleaf template resover, template engine and view resolver will be created. Template resolver is used to resolve /template relative to the root of classpath.
+
    3.5 Spring MVC is in classpath, so the Spring dispatcherServlet will be configured and Spring MVC will be enabled.
+
    3.6 Spring MVC Web is in classpath, so a resource handler will be registered to server resource from /static relative to the root of the classpath.
+
    3.7 Tomcat is in classpath, so a tomcat will be launched and listen port on 8080(or server.port in application.properties)
 
 
