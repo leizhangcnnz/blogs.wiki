@@ -72,14 +72,13 @@ Overly general terms should be avoided or qualified. For example, `rowValues` is
 
 **Example**
 
-`http://avengers.kiwiplan.com/pic/api/v1/material-consumption?orderNumber=13811`
+`http://sub-domain.domain.com/product/api/v1/material-consumption?orderNumber=13811`
 
 In the above example:
 
 - protocol/scheme: `http://`
-- sub-domain: `avengers`
-- domain: `kiwiplan.com`
-- path: `/pic/v1/material-consumption`
+- domain: `domain.com`
+- path: `/product/v1/material-consumption`
 - query string: `?orderNumber=13811`
 - query parameters
   - orderNumber: 13811
